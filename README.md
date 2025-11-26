@@ -1,4 +1,4 @@
-# CrownSync AI - Vespa Multimodal Search Documentation
+# CrownSync AI - Multimodal Search Documentation
 
 This directory contains all documentation for the Vespa multimodal search feature implementation.
 
