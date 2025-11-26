@@ -1,0 +1,19 @@
+{
+  "name": "crownsync-asset-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CrownSync AI Asset Catalog with Vespa Multimodal Search",
+  "scripts": {
+    "setup": "./scripts/setup.sh",
+    "start": "./scripts/start.sh",
+    "stop": "./scripts/stop.sh",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:frontend\"",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:server": "npm run dev --prefix server",
+    "build": "npm run build --prefix frontend",
+    "prod": "npm run build && NODE_ENV=production npm run start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
